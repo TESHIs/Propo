@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Poppins', sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.portfolio{
+    height: 100vh;
+    width: 100vw;
+    background: darkgray;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+}
+.logo::first-letter{
+    font-size: 40px;
+    border: 2px solid #222;
+    border-right: transparent;
+    padding-left: 5px;
+    color: darkred;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 10px 20px;
+}
+nav ul li a{
+    position: relative;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 0;
+}
+nav ul li a:hover{
+    color: darkred;
+}
+nav ul li a::after{
+    content: " ";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: darkred;
+    transition: 0.3s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.btn{
+    color: #0a6fd6;
+    font-size: 16px;
+    text-transform: uppercase;
+    background: darkred;
+    padding: 10px 30px;
+    border-radius: 500px;
+    display: inline-block;
+    font-weight: 500;
+    transition: all 0.4s ease-in-out;
+    border: 2px solid darkred;    
+}
+.btn:hover{
+    background: transparent;
+    color: #333;
+    
+}
+.detail{
+    position: absolute;
+    top: 35%;
+    left: 8%;
+}
+.detail h1{
+    color:#333;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 70px;
+
+}
+        
+.detail h1 span{
+    color: darkred;
+
+} 
+.detail p{
+    color: #333;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+
+}
+.image{
+    position: absolute;
+    width: 30%;
+    height: 30%;
+    top: 145px;
+    right: 80px;
+}
+.image img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 500px;
+}
+.detail{
+    position: absolute;
+    top: 35%;
+    left: 8%;
+}
+/* ===== Section Layout ===== */
+section{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* ===== Section Titles ===== */
+section h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #0a6fd6;
+    border-left: 6px solid #0a6fd6;
+    padding-left: 10px;
+}
+
+/* ===== contact-section ===== */
+.contact-section p{
+    font-size: 18px;
+    color: #0a6fd6;
+    margin-bottom: 10px;
+}
+
+/* ===== Contact Form =====*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input, form textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #0a6fd6;
+    font-size: 16px;
+}
+
+form textarea {
+    height: 150px;
+    resize: none;
+}
+
+form button {
+    width: 200px;
+    padding: 12px;
+    background: #25d366;
+    border: none;
+    color: darkred;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background-color: #25d366;
+     cursor: pointer;
+    
+}
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+}
+@media (max-width:  768px)  {
+    .projects {
+        flex-direction: column;
+    }
+}
+
+/* ===== Social Media Icons =====*/
+.social-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.social-links a {
+    width: 45px;
+    height: 45px;
+    background-color: #0a6fd6;
+    color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    background-color: darkred;
+    color: #0a6fd6;
+}
+/* social-icons-container */
+.fa-facebook-f { color: #004a99;}
+.fa-twitter { color: #333;}
+.fa-github { color: #333;}
+.fa-linkedin-in { color: #004a99;}
+.fa-whatsapp { color: #25d366;}
+.social-icons-container i {
+  font-size: 20px;
+  margin: 10px;          
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 480px)  {
+    body {
+      font-size: 14px;
+    }
+}
+.social-links {
+    justify-content: center;   
+}
+
+@media (max-width: 700px)  {
+    .container {
+        width: 95%;
+    }
+}
+/* Home.html */
+
+/* About.html */
+
+
+/* Services.html */
+/* skills.html */
+/* Contact.html */
+
+
